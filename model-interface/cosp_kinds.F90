@@ -31,9 +31,8 @@
 !
 ! %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 MODULE cosp_kinds
+  USE modprecision, ONLY: field_r
   implicit none
-  INTEGER, PARAMETER :: sp = SELECTED_REAL_KIND( 6, 37)
-  INTEGER, PARAMETER :: dp = SELECTED_REAL_KIND(12,307)
-  INTEGER, PARAMETER :: wp = sp
+  INTEGER, PARAMETER :: wp = field_r
 
 END MODULE cosp_kinds
