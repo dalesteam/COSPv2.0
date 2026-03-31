@@ -31,8 +31,11 @@
 !
 ! %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 MODULE cosp_kinds
-  USE modprecision, ONLY: field_r
+  USE iso_fortran_env, ONLY: real32, real64
+  USE modprecision,    ONLY: field_r
   implicit none
+  INTEGER, PARAMETER :: sp = real32
+  INTEGER, PARAMETER :: dp = real64
   INTEGER, PARAMETER :: wp = field_r
 
 END MODULE cosp_kinds
